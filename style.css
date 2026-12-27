@@ -1,0 +1,401 @@
+/* NAVIGATION BUTTONS */
+.navtabs button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+
+  width: 100%;
+  padding: 12px 16px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+/* COMMUNITY LINK */
+.navtabs button a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-decoration: none;
+}
+
+/* NAVIGATION ICONS */
+.navtabs img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* NAVIGATION TEXT */
+.navtabs span {
+  font-size: 16px;
+}
+
+
+/*=============================================================*/
+
+.arrange a {
+  display: inline-block;
+} /*control the width*/
+
+/* REMOVE UNDERLINES FROM ALL LINKS */
+a,
+a:visited,
+a:hover,
+a:active {
+  text-decoration: none;
+}
+
+
+/*=============================================================*/
+/* THE NAVIGATION TAB MENU */
+/*=============================================================*/
+
+.navigationmenu {
+  border: solid 1px red;
+  background: rgba(0, 0, 0, 0.85);
+  display: none;
+  position: fixed;
+  top: 60px;
+  width: 96%;
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+.navigationmenu.show {
+  display: block;
+}
+
+/* Navigation buttons */
+
+#homebtn,
+#sponsorshipbtn,
+#communitybtn {
+  outline: none;
+  color: #999;
+  background: black;
+  padding: 10px;
+  border: none;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.navtabs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: none;
+  width: 100%;
+}
+
+/* Navigation hover */
+
+#homebtn:hover,
+#sponsorshipbtn:hover,
+#communitybtn:hover,
+.aboutusbtn:hover {
+  color: white;
+}
+
+/* About us and sponsorship sections */
+
+.aboutussection,
+.sponsorshipsection {
+  min-height: 100vh;
+  border: 1px solid white;
+  display: none;
+}
+
+
+/*=============================================================*/
+/* THE HEADER BUTTONS DESIGNS */
+/*=============================================================*/
+
+body {
+  background: #000000;
+  color: white;
+}
+
+.details {
+  border: none;
+  outline: none;
+}
+
+.header {
+  position: relative;
+  left: 50%;
+  bottom: 50px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  width: 50%;
+  background: black;
+}
+
+/* Menu button */
+
+#menubtn {
+  outline: none;
+  background: #212227;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* User logo */
+
+#userlogo {
+  background: #212227;
+  height: 40px;
+  width: 40px;
+  border-radius: 50px;
+  display: flex;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Notification button */
+
+.notificationbtn {
+  background: #212227;
+  height: 40px;
+  width: 40px;
+  border-radius: 50px;
+  display: flex;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/*=============================================================*/
+/* ANNOUNCEMENTS SECTION DESIGNS */
+/*=============================================================*/
+
+.Anno {
+  text-align: center;
+}
+
+.arrange {
+  display: flex;
+  justify-content: space-around;
+}
+
+.a {
+  background: #2F303D;
+  border: none;
+  border-radius: 5px;
+  padding: 5px;
+  outline: none;
+}
+
+.a span,
+.navtabs span {
+  color: white;
+}
+
+/* Announcement image */
+
+#notice {
+  display: flex;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.img {
+  height: 350px;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Dots system */
+
+.dots {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.dot {
+  width: 50px;
+  height: 4px;
+  background: #555;
+  border-radius: 5px;
+}
+
+.dot.active {
+  background: white;
+}
+
+
+/*=============================================================*/
+/* THE WATCHING SHOWS BUTTON SECTION DESIGNS */
+/*=============================================================*/
+
+.booksSection {
+  display: flex;
+  padding: 15px;
+  justify-content: space-around;
+  border-top: none;
+}
+
+#novelsSectionBtn,
+#comicsSectionBtn {
+  background: #F9F9FA;
+  color: #000;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  padding: 8px 20px;
+  cursor: pointer;
+  
+}
+
+/* Smooth expansion */
+
+#novelsSectionBtn:hover,
+#comicsSectionBtn:hover {
+  background: #B4B5C0;
+  width: 50%;
+  color: #000;
+  border-radius: 10px;
+}
+
+/* Section title */
+
+.section-title {
+  margin-top: 50px;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 10px;
+  opacity: 0.8;
+}
+
+
+/* THE NOVELS AND COMICS CONTENT SECTIONS */
+
+.Section {
+  display: none;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 90vh;
+  height: auto;
+  padding: 20px;
+  margin-bottom: 20px;
+  overflow: visible;
+  
+}
+
+.redLine {
+  border: none;
+  height: 2px;
+  background: grey;
+}
+
+
+/* Show the selected section */
+
+.Section.active-section {
+  display: block;
+}
+
+/*=============================================================*/
+/* FOOTER */
+/*=============================================================*/
+
+footer {
+  padding: 30px;
+  background: #212227;
+}
+
+
+/* =====================================
+   NAVIGATION MENU BACKDROP
+===================================== */
+
+.menuBackdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  z-index: 99;
+}
+
+.menuBackdrop.show {
+  display: block;
+}
+
+
+/* =====================================
+   NAVIGATION MENU LAYER
+===================================== */
+
+.navigationmenu {
+  z-index: 100;
+}
+
+
+/* =====================================
+   CLOSE MENU BUTTON
+===================================== */
+
+#closeMenuBtn {
+  display: block;
+  margin-left: auto;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  color: white;
+  background: #212227;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+
+
+/*=============================================================*/
+/* MOBILE RESPONSIVENESS */
+/*=============================================================*/
+
+@media (max-width: 600px) {
+
+  .booksSection {
+    gap: 10px;
+  }
+  
+  #novelsSectionBtn,
+  #comicsSectionBtn {
+    padding: 5px 10px;
+  }
+
+  #notice {
+    height: auto;
+  }
+
+  .img {
+    height: auto;
+    max-height: 350px;
+  }
+
+}
+
